@@ -1,150 +1,145 @@
 <div align="center">
 
-<img src="assets/logo.png" width="96" height="96" alt="Logo Ranting">
+<img src="assets/logo.png" width="96" height="96" alt="Ranting logo">
 
 # Ranting
 
-**Browser kanvas untuk Windows.**<br>
-Tiap halaman jadi kartu hidup di kanvas tanpa batas, dan link yang kamu buka tumbuh jadi cabang.
+**A canvas browser for Windows.**<br>
+Every page is a live card on an infinite canvas, and the links you open grow into branches.
 
-<a href="https://github.com/13kailouis/ranting-releases/releases/latest"><img src="https://img.shields.io/badge/Unduh_untuk_Windows-2E6CF6?style=for-the-badge" alt="Unduh untuk Windows" height="38"></a>
+**English** · [Bahasa Indonesia](README.id.md)
 
-<a href="https://github.com/13kailouis/ranting-releases/releases/latest"><img src="https://img.shields.io/github/v/release/13kailouis/ranting-releases?label=versi&color=2E6CF6&style=flat-square" alt="Versi terbaru"></a>
-<img src="https://img.shields.io/badge/Windows-10%20%26%2011%20(64--bit)-0F172A?style=flat-square" alt="Windows 10 dan 11, 64-bit">
-<img src="https://img.shields.io/badge/gratis-tanpa_iklan-14A3A3?style=flat-square" alt="Gratis, tanpa iklan">
+<a href="https://github.com/13kailouis/ranting-releases/releases/latest"><img src="https://img.shields.io/badge/Download_for_Windows-2E6CF6?style=for-the-badge" alt="Download for Windows" height="38"></a>
+
+<a href="https://github.com/13kailouis/ranting-releases/releases/latest"><img src="https://img.shields.io/github/v/release/13kailouis/ranting-releases?label=version&color=2E6CF6&style=flat-square" alt="Latest version"></a>
+<img src="https://img.shields.io/badge/Windows-10%20%26%2011%20(64--bit)-0F172A?style=flat-square" alt="Windows 10 and 11, 64-bit">
+<img src="https://img.shields.io/badge/free-no_ads-14A3A3?style=flat-square" alt="Free, no ads">
 
 <br><br>
 
-<img src="assets/kanvas.jpg" alt="Kanvas Ranting: halaman Wikipedia sebagai kartu yang bercabang dari satu halaman awal" width="100%">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/canvas-dark.jpg">
+  <img src="assets/canvas.jpg" alt="The Ranting canvas: Wikipedia pages as cards branching out from one starting page" width="100%">
+</picture>
 
 </div>
 
 <br>
 
-## Kenapa Ranting?
+## Why Ranting?
 
-Di browser biasa, tab berjejer sampai tidak terbaca dan kamu lupa dari mana sebuah halaman dibuka.
-Di Ranting, setiap halaman adalah kartu di kanvas. Link yang kamu klik muncul sebagai cabang di sebelah
-kartu asalnya, jadi alur riset, belanja, atau kerja kamu tetap kelihatan.
+In a regular browser, tabs pile up until you can't read them, and you lose track of where a page came from.
+In Ranting, every page is a card on a canvas. The links you click appear as branches next to the card they came
+from, so your research, shopping, or work stays easy to follow.
 
-- **Kanvas tanpa batas.** Geser, perbesar, dan rapikan kartu seperti di papan tulis. Kartu yang tidak dipakai tidur sendiri supaya RAM tetap lega.
-- **Ruang.** Pisahkan Kerja, Riset, dan Belanja, masing-masing dengan ikon dan warna sendiri.
-- **Privat sejak awal.** Iklan dan pelacak diblokir, dan Ranting sendiri tidak mengumpulkan data apa pun.
+- **Infinite canvas.** Pan, zoom, and arrange cards like a whiteboard. Cards you aren't using go to sleep on their own to save memory.
+- **Spaces.** Keep Work, Research, and Shopping apart, each with its own icon and color.
+- **Private by design.** Ads and trackers are blocked, and Ranting itself collects no data at all.
 
 <br>
 
-## Fitur
+## Features
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="assets/favorit.jpg" alt="Halaman Favorit dengan folder Belajar, Belanja, dan Kerja"><br>
-      <b>Favorit</b><br>
-      Simpan halaman dengan bintang atau <kbd>Ctrl</kbd> <kbd>D</kbd>, atur dalam folder, lalu impor dari Chrome, Edge, Brave, atau berkas HTML.
+      <img src="assets/bookmarks.jpg" alt="The Bookmarks page with Learning, Shopping and Work folders"><br>
+      <b>Bookmarks</b><br>
+      Save pages with the star or <kbd>Ctrl</kbd> <kbd>D</kbd>, organize them in folders, and import from Chrome, Edge, Brave, or an HTML file.
     </td>
     <td width="50%" valign="top">
-      <img src="assets/palet.jpg" alt="Palet pencarian yang menampilkan favorit, tab terbuka, dan pratinjau"><br>
-      <b>Satu kotak untuk semuanya</b><br>
-      <kbd>Ctrl</kbd> <kbd>K</kbd> mencari tab yang terbuka, favorit, riwayat, perintah, dan web sekaligus, lengkap dengan pratinjau.
+      <img src="assets/command-palette.jpg" alt="The command palette showing bookmarks, open tabs and a preview"><br>
+      <b>One box for everything</b><br>
+      <kbd>Ctrl</kbd> <kbd>K</kbd> searches open tabs, bookmarks, history, commands, and the web at once, with a live preview.
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <img src="assets/login-terpisah.jpg" alt="Pengaturan ruang dengan sakelar Login terpisah"><br>
-      <b>Login terpisah per ruang</b><br>
-      Gmail kantor di ruang Kerja dan Gmail pribadi di Home, terbuka bersamaan. Cookie dan akun tiap ruang tidak bercampur.
+      <img src="assets/separate-logins.jpg" alt="Space settings with the Separate logins switch"><br>
+      <b>Separate logins per space</b><br>
+      Your work Gmail in the Work space and your personal Gmail in Home, side by side. Cookies and accounts never mix between spaces.
     </td>
     <td width="50%" valign="top">
-      <img src="assets/ruang-privat.jpg" alt="Halaman awal ruang privat"><br>
-      <b>Ruang privat</b><br>
-      <kbd>Ctrl</kbd> <kbd>Shift</kbd> <kbd>N</kbd>. Tidak masuk riwayat, tidak disimpan, dan cookie serta login dibuang saat ruang ditutup.
+      <img src="assets/private-space.jpg" alt="The start page of a private space"><br>
+      <b>Private space</b><br>
+      <kbd>Ctrl</kbd> <kbd>Shift</kbd> <kbd>N</kbd>. Nothing goes into your history, nothing is saved, and cookies and logins are wiped when you close the space.
     </td>
   </tr>
 </table>
 
-**Selain itu**
+**Also included**
 
-- **Blokir iklan & pelacak** (EasyList, EasyPrivacy, uBlock). Bisa dimatikan per situs dari menu kartu.
-- **Halaman Unduhan dan Riwayat** (<kbd>Ctrl</kbd> <kbd>J</kbd>, <kbd>Ctrl</kbd> <kbd>H</kbd>), plus hapus data penjelajahan dengan rentang waktu.
-- **PDF terbuka langsung di kartu**, lengkap dengan zoom, cetak, dan unduh.
-- **Jadikan browser bawaan Windows**, supaya link dari WhatsApp, email, atau dokumen terbuka sebagai kartu baru.
-- **Pembaruan otomatis.** Versi baru diunduh di latar dan terpasang saat Ranting ditutup.
-- **Mode gelap**, enam warna ruang, dan **12 bahasa** termasuk Bahasa Indonesia.
-- Urungkan dan ulangi (<kbd>Ctrl</kbd> <kbd>Z</kbd> / <kbd>Ctrl</kbd> <kbd>Y</kbd>) untuk kartu yang ditutup, dipindah, atau diubah ukurannya.
-
-<br>
-
-## Unduh dan pasang
-
-1. Buka [rilis terbaru](https://github.com/13kailouis/ranting-releases/releases/latest), lalu unduh **`Ranting-Setup-x.y.z.exe`**.
-2. Jalankan berkasnya. Ranting langsung terpasang dan membuat pintasan di Desktop dan menu Start.
-3. Kalau Windows SmartScreen bertanya, klik **Info selengkapnya**, lalu **Tetap jalankan**. Ini muncul karena installer belum memakai sertifikat penandatanganan kode.
-
-Setelah terpasang, Ranting memperbarui dirinya sendiri. Kebutuhan: Windows 10 atau 11 64-bit, RAM 4 GB atau
-lebih (8 GB disarankan), dan ruang kosong sekitar 400 MB.
+- **Ad and tracker blocker** using EasyList, EasyPrivacy, and uBlock filters. Turn it off for any site from the card menu.
+- **Downloads and History pages** (<kbd>Ctrl</kbd> <kbd>J</kbd>, <kbd>Ctrl</kbd> <kbd>H</kbd>), plus clearing browsing data by time range.
+- **PDFs open right in the card**, with zoom, print, and download.
+- **Default browser support**, so links from chat apps, email, and documents open as new cards.
+- **Automatic updates.** New versions download in the background and install when you close Ranting.
+- **Dark mode**, six space colors, and **12 languages**.
+- Undo and redo (<kbd>Ctrl</kbd> <kbd>Z</kbd> / <kbd>Ctrl</kbd> <kbd>Y</kbd>) for cards you close, move, or resize.
 
 <br>
 
-## Pintasan penting
+## Download and install
 
-| Pintasan | Fungsi |
+1. Open the [latest release](https://github.com/13kailouis/ranting-releases/releases/latest) and download **`Ranting-Setup-x.y.z.exe`**.
+2. Run it. Ranting installs right away and adds shortcuts to your desktop and Start menu.
+3. If Windows SmartScreen appears, click **More info**, then **Run anyway**. It shows up because the installer isn't code-signed yet.
+
+After that, Ranting keeps itself up to date. Requirements: Windows 10 or 11 (64-bit), 4 GB of RAM or more
+(8 GB recommended), and about 400 MB of free disk space.
+
+<br>
+
+## Keyboard shortcuts
+
+| Shortcut | Action |
 | --- | --- |
-| <kbd>Ctrl</kbd> <kbd>T</kbd> | Kartu baru |
-| <kbd>Ctrl</kbd> <kbd>K</kbd> | Cari apa saja |
-| <kbd>Ctrl</kbd> <kbd>L</kbd> | Ganti alamat kartu aktif |
-| <kbd>Ctrl</kbd> <kbd>W</kbd> / <kbd>Ctrl</kbd> <kbd>Shift</kbd> <kbd>T</kbd> | Tutup kartu / buka lagi |
-| <kbd>Ctrl</kbd> <kbd>D</kbd> / <kbd>Ctrl</kbd> <kbd>Shift</kbd> <kbd>O</kbd> | Simpan ke Favorit / halaman Favorit |
-| <kbd>Ctrl</kbd> <kbd>H</kbd> / <kbd>Ctrl</kbd> <kbd>J</kbd> | Riwayat / Unduhan |
-| <kbd>Ctrl</kbd> <kbd>Shift</kbd> <kbd>N</kbd> | Ruang privat baru |
-| <kbd>Ctrl</kbd> <kbd>Shift</kbd> <kbd>1</kbd> … <kbd>9</kbd> | Pindah ruang |
-| <kbd>Ctrl</kbd> <kbd>.</kbd> | Fokus ke kartu, sekali lagi untuk kembali |
-| <kbd>Ctrl</kbd> <kbd>/</kbd> | Semua pintasan |
+| <kbd>Ctrl</kbd> <kbd>T</kbd> | New card |
+| <kbd>Ctrl</kbd> <kbd>K</kbd> | Search everything |
+| <kbd>Ctrl</kbd> <kbd>L</kbd> | Change the active card's address |
+| <kbd>Ctrl</kbd> <kbd>W</kbd> / <kbd>Ctrl</kbd> <kbd>Shift</kbd> <kbd>T</kbd> | Close card / reopen it |
+| <kbd>Ctrl</kbd> <kbd>D</kbd> / <kbd>Ctrl</kbd> <kbd>Shift</kbd> <kbd>O</kbd> | Bookmark page / open Bookmarks |
+| <kbd>Ctrl</kbd> <kbd>H</kbd> / <kbd>Ctrl</kbd> <kbd>J</kbd> | History / Downloads |
+| <kbd>Ctrl</kbd> <kbd>Shift</kbd> <kbd>N</kbd> | New private space |
+| <kbd>Ctrl</kbd> <kbd>Shift</kbd> <kbd>1</kbd> … <kbd>9</kbd> | Switch space |
+| <kbd>Ctrl</kbd> <kbd>.</kbd> | Focus a card, press again to go back |
+| <kbd>Ctrl</kbd> <kbd>/</kbd> | All shortcuts |
 
 <br>
 
-## Privasi
+## Privacy
 
-Ranting **tidak punya pelacak, analitik, atau telemetri**, dan tidak memerlukan akun. Kartu, favorit, riwayat,
-dan pengaturan disimpan hanya di komputer kamu (`%APPDATA%\Ranting`).
+Ranting has **no trackers, analytics, or telemetry**, and it doesn't need an account. Your cards, bookmarks,
+history, and settings stay on your computer (`%APPDATA%\Ranting`).
 
-Ranting sendiri hanya menghubungi dua tempat:
+Ranting itself only connects to two places:
 
-- **GitHub**, untuk memeriksa dan mengunduh versi baru.
-- **GitHub / jsDelivr**, untuk memperbarui daftar filter iklan setiap beberapa hari.
+- **GitHub**, to check for and download new versions.
+- **GitHub / jsDelivr**, to refresh the ad-blocking filter lists every few days.
 
-Keduanya tidak menerima riwayat atau data pribadi. Selebihnya, yang terhubung hanyalah situs yang kamu buka dan
-mesin pencari yang kamu pilih (Google, DuckDuckGo, atau Bing, bisa diganti di Pengaturan).
-
-<br>
-
-## Tanya jawab
-
-**Apakah Ranting gratis?**<br>
-Ya, gratis dan tanpa iklan.
-
-**Apakah kode sumbernya tersedia?**<br>
-Belum. Repositori ini hanya berisi installer dan berkas pembaruan otomatis.
-
-**Bagaimana cara menghapus Ranting?**<br>
-Pengaturan Windows → Aplikasi → Aplikasi terinstal → Ranting → Copot pemasangan. Data kamu di
-`%APPDATA%\Ranting` tidak ikut terhapus; hapus foldernya kalau ingin bersih total.
-
-**Menemukan masalah atau punya ide?**<br>
-Tulis di tab [Issues](https://github.com/13kailouis/ranting-releases/issues). Sertakan versi Ranting
-(Pengaturan → Umum) dan langkah untuk memunculkan masalahnya.
+Neither one receives your history or any personal data. Everything else is just the sites you visit and the
+search engine you choose (Google, DuckDuckGo, or Bing, which you can change in Settings).
 
 <br>
 
-## In English
+## FAQ
 
-**Ranting** is a canvas browser for Windows: every page is a live card on an infinite canvas, and the links you
-open grow as branches next to the page they came from. It includes spaces with separate logins, a private space,
-bookmarks with import from Chrome, Edge and Brave, a built-in ad and tracker blocker, PDF viewing, automatic
-updates, dark mode and 12 languages. Ranting collects no data. Download the latest installer from
-[Releases](https://github.com/13kailouis/ranting-releases/releases/latest).
+**Is Ranting free?**<br>
+Yes. It's free and has no ads.
+
+**Is the source code available?**<br>
+Not at the moment. This repository hosts the installers and the automatic update files.
+
+**How do I uninstall it?**<br>
+Windows Settings → Apps → Installed apps → Ranting → Uninstall. Your data in `%APPDATA%\Ranting` is kept;
+delete that folder too if you want a clean removal.
+
+**Found a bug or have an idea?**<br>
+Open an [issue](https://github.com/13kailouis/ranting-releases/issues). Include your Ranting version
+(Settings → General) and the steps to reproduce the problem.
 
 <br>
 
 <div align="center">
-<sub>© 2026 Ranting. Hak cipta dilindungi.</sub>
+<sub>© 2026 Ranting. All rights reserved.</sub>
 </div>
