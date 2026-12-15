@@ -10,7 +10,6 @@ Tiap halaman jadi kartu hidup di kanvas tanpa batas, dan link yang kamu buka tum
 <a href="https://github.com/13kailouis/ranting-releases/releases/latest"><img src="https://img.shields.io/badge/Unduh_untuk_Windows-2E6CF6?style=for-the-badge" alt="Unduh untuk Windows" height="38"></a>
 
 <a href="https://github.com/13kailouis/ranting-releases/releases/latest"><img src="https://img.shields.io/github/v/release/13kailouis/ranting-releases?label=versi&color=2E6CF6&style=flat-square" alt="Versi terbaru"></a>
-<a href="https://github.com/13kailouis/ranting-releases/releases"><img src="https://img.shields.io/github/downloads/13kailouis/ranting-releases/total?label=unduhan&color=22B35E&style=flat-square" alt="Jumlah unduhan"></a>
 <img src="https://img.shields.io/badge/Windows-10%20%26%2011%20(64--bit)-0F172A?style=flat-square" alt="Windows 10 dan 11, 64-bit">
 <img src="https://img.shields.io/badge/gratis-tanpa_iklan-14A3A3?style=flat-square" alt="Gratis, tanpa iklan">
 
