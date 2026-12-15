@@ -7,7 +7,7 @@
 **Browser kanvas untuk Windows.**<br>
 Tiap halaman jadi kartu hidup di kanvas tanpa batas, dan link yang kamu buka tumbuh jadi cabang.
 
-[English](README.md) · **Bahasa Indonesia**
+[English](README.md) · **Bahasa Indonesia** · [Dukung ♥](#dukung-ranting)
 
 <a href="https://github.com/13kailouis/ranting-releases/releases/latest"><img src="https://img.shields.io/badge/Unduh_untuk_Windows-2E6CF6?style=for-the-badge" alt="Unduh untuk Windows" height="38"></a>
 
@@ -116,6 +116,17 @@ Ranting sendiri hanya menghubungi dua tempat:
 
 Keduanya tidak menerima riwayat atau data pribadi. Selebihnya, yang terhubung hanyalah situs yang kamu buka dan
 mesin pencari yang kamu pilih (Google, DuckDuckGo, atau Bing, bisa diganti di Pengaturan).
+
+<br>
+
+## Dukung Ranting
+
+Ranting gratis, tanpa iklan, dan tidak mengumpulkan data. Kalau Ranting menghemat waktumu, kamu bisa ikut menjaganya
+tetap begitu. Berapa pun nilainya membantu, sekali atau bulanan, dan tidak perlu membuat akun.
+
+<a href="https://ko-fi.com/ranting"><img src="https://img.shields.io/badge/Dukung_di_Ko--fi-2E6CF6?style=for-the-badge&logo=kofi&logoColor=white" alt="Dukung Ranting di Ko-fi" height="36"></a>
+
+Kamu juga bisa membantu dengan memberi bintang pada repo ini dan menceritakannya ke teman. Terima kasih!
 
 <br>
 

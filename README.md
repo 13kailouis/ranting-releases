@@ -7,7 +7,7 @@
 **A canvas browser for Windows.**<br>
 Every page is a live card on an infinite canvas, and the links you open grow into branches.
 
-**English** · [Bahasa Indonesia](README.id.md)
+**English** · [Bahasa Indonesia](README.id.md) · [Support ♥](#support-ranting)
 
 <a href="https://github.com/13kailouis/ranting-releases/releases/latest"><img src="https://img.shields.io/badge/Download_for_Windows-2E6CF6?style=for-the-badge" alt="Download for Windows" height="38"></a>
 
@@ -119,6 +119,17 @@ Ranting itself only connects to two places:
 
 Neither one receives your history or any personal data. Everything else is just the sites you visit and the
 search engine you choose (Google, DuckDuckGo, or Bing, which you can change in Settings).
+
+<br>
+
+## Support Ranting
+
+Ranting is free, has no ads, and collects no data. If it saves you time, you can help keep it that way.
+Any amount helps, one-time or monthly, and no account is needed.
+
+<a href="https://ko-fi.com/ranting"><img src="https://img.shields.io/badge/Support_on_Ko--fi-2E6CF6?style=for-the-badge&logo=kofi&logoColor=white" alt="Support Ranting on Ko-fi" height="36"></a>
+
+You can also help by starring this repository and telling a friend. Thank you!
 
 <br>
 
