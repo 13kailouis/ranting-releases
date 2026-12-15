@@ -17,7 +17,7 @@ Tiap halaman jadi kartu hidup di kanvas tanpa batas, dan link yang kamu buka tum
 
 <br><br>
 
-<img src="assets/id/kanvas.jpg" alt="Kanvas Ranting: halaman Wikipedia sebagai kartu yang bercabang dari satu halaman awal" width="100%">
+<img src="assets/demo.webp" alt="Demo Ranting: mengklik link di kartu pencarian membuat kartu baru tumbuh sebagai cabang, jadi seluruh rencana perjalanan tetap di satu kanvas" width="100%">
 
 </div>
 

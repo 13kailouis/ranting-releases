@@ -17,10 +17,7 @@ Every page is a live card on an infinite canvas, and the links you open grow int
 
 <br><br>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/canvas-dark.jpg">
-  <img src="assets/canvas.jpg" alt="The Ranting canvas: Wikipedia pages as cards branching out from one starting page" width="100%">
-</picture>
+<img src="assets/demo.webp" alt="Ranting demo: clicking links on a search card makes new cards grow out as branches, so the whole trip plan stays on one canvas" width="100%">
 
 </div>
 
